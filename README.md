@@ -1,0 +1,36 @@
+# passeed
+
+A Pascal compiler that builds itself from a few bytes, on the way to Free Pascal, without C. This repository holds the plan, no code yet.
+
+| Step | Written in | Translates | State |
+|---|---|---|---|
+| [fortseed](https://github.com/lazy-fortran/fortseed): seed, A1, A2, F0 | bytes, assembly | the Fortran of F0 | runs on three processors |
+| Pa1 | Fortran of F0 | the Pascal of Pa2 | after C1 and G1 |
+| Pa2 | Pascal | a subset of Pascal, itself | next |
+| Pa3 … | Pascal | what Free Pascal needs | open |
+| Free Pascal, downloaded | Pascal | Pascal | |
+
+Each release of Free Pascal is [built with the one before](https://wiki.freepascal.org/Installing_the_Free_Pascal_Compiler). No path from source is known to us, so this would be the first.
+
+## What Free Pascal needs
+
+Counted in the compiler of version 3.2.2, 244 units:
+
+| Part | Tokens |
+|---|---:|
+| common to all processors | 1,115,700 |
+| x86-64 with its part in common with 32 bits | 175,600 |
+
+It uses about 950 classes with 1,400 virtual and 1,800 overriding methods, 170 old objects, 150 sets, 640 lines with `ansistring`, 250 with real numbers, 30 `try`, 20 generics, 5 with assembly, and the units `sysutils`, `baseunix`,
+`unix`, `math`, `dos`, `objects` and `strings`. Classes, sets and texts that manage their memory are therefore the main work.
+
+## Plan
+
+1. Pa2 in Pascal, with the size of its counterparts in [C](https://github.com/lazy-fortran/cseed), [Go](https://github.com/lazy-fortran/goseed) and [Ada](https://github.com/lazy-fortran/adaseed): integers, characters, arrays, records, `var` arguments, procedures inside procedures. Free Pascal builds it first.
+2. Pa1 in the Fortran of F0, for exactly the Pascal of Pa2.
+3. The next files in this order: units, pointers, sets, texts, classes, exceptions, real numbers.
+4. Free Pascal translates itself, and the result is compared with a released one.
+
+Open: whether an older and smaller version of Free Pascal shortens the path by more than the additional versions cost.
+
+Rules that all languages share: [fortseed](https://github.com/lazy-fortran/fortseed#rules-for-all-of-them). MIT licence.
