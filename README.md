@@ -5,7 +5,7 @@ A Pascal compiler that builds itself from a few bytes, on the way to Free Pascal
 | Step | Written in | Translates | State |
 |---|---|---|---|
 | [fortseed](https://github.com/lazy-fortran/fortseed): seed, A1, A2, F0 | bytes, assembly | the Fortran of F0 | runs on three processors |
-| Pa1 | Fortran of F0 | the Pascal of Pa2 | after C1 and G1 |
+| Pa1 | Fortran of F0 | the Pascal of Pa2 | next, after Pa2 |
 | Pa2 | Pascal | a subset of Pascal, itself | next |
 | Pa3 … | Pascal | what Free Pascal needs | open |
 | Free Pascal, downloaded | Pascal | Pascal | |
@@ -30,6 +30,8 @@ It uses about 950 classes with 1,400 virtual and 1,800 overriding methods, 170 o
 2. Pa1 in the Fortran of F0, for exactly the Pascal of Pa2.
 3. The next files in this order: units, pointers, sets, texts, classes, exceptions, real numbers.
 4. Free Pascal translates itself, and the result is compared with a released one.
+
+The [plan for all languages](https://github.com/lazy-fortran/fortseed/blob/main/docs/plan.md) puts this after Lua and C. The result is the command `fpc`. The repository also gets a list `steps` for FortOS.
 
 Open: whether an older and smaller version of Free Pascal shortens the path by more than the additional versions cost.
 
