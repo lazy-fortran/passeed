@@ -33,4 +33,16 @@ It uses about 950 classes with 1,400 virtual and 1,800 overriding methods, 170 o
 
 Open: whether an older and smaller version of Free Pascal shortens the path by more than the additional versions cost.
 
-Rules that all languages share: [fortseed](https://github.com/lazy-fortran/fortseed#rules-for-all-of-them). MIT licence.
+Rules that all languages share: [fortseed](https://github.com/lazy-fortran/fortseed#rules-for-all-of-them).
+
+Licensed under [MIT](LICENSE-MIT) or the [GPL](LICENSE-GPL-2) from version 2 on, the licence of the compiler Free Pascal, as you like (`MIT OR GPL-2.0-or-later`).
+
+## No warranty, no liability
+
+This applies whichever licence you choose, and in addition to its own terms:
+
+- Everything here is provided free of charge and as it is, without warranty of any kind, whether express or implied. That includes fitness for a purpose, freedom from errors, security and the rights of others.
+- As far as the law permits, the authors and contributors are not liable for any damage, direct or indirect, that arises from this software, from its use, from programs made with it, or from the fact that it
+  cannot be used. That includes lost data, lost profit, interrupted work, damaged devices and gaps in security.
+- Nobody is obliged to give support, corrections or updates.
+- You use it at your own risk and check yourself whether it suits your purpose. It is not made for uses where an error could endanger people, property or the environment.
