@@ -35,7 +35,7 @@ Open: whether an older and smaller version of Free Pascal shortens the path by m
 
 Rules that all languages share: [fortseed](https://github.com/lazy-fortran/fortseed#rules-for-all-of-them).
 
-Licensed under [MIT](LICENSE-MIT) or the [GPL](LICENSE-GPL-2) from version 2 on, the licence of the compiler Free Pascal, as you like (`MIT OR GPL-2.0-or-later`).
+Licensed under [MIT](LICENSE-MIT) or the [GPL](LICENSE-GPL-2) from version 2 on, the licence of the compiler Free Pascal, as you like (`MIT OR GPL-2.0-or-later`). MIT applies unless you choose the other one.
 
 ## No warranty, no liability
 
